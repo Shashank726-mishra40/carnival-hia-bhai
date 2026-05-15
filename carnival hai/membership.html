@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Membership – PowerGym</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="logo">POWER<span>GYM</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="membership.html" class="active">Membership</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="shop.html">Shop</a>
+        <a href="premium-content.html">Premium Vault</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">☀</button>
+        <a href="membership.html" class="btn-primary">Join Now</a>
+      </div>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="membership.html">Membership</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="shop.html">Shop</a>
+      <a href="premium-content.html">Premium Vault</a>
+      <a href="membership.html" class="btn-primary">Join Now</a>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content reveal">
+      <p class="section-eyebrow">Plans & Pricing</p>
+      <h1>Choose Your <span class="accent">Plan</span></h1>
+      <p>Flexible memberships built for every goal and lifestyle.</p>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="section membership-section">
+    <div class="container">
+      <div class="plans-grid">
+
+        <div class="plan-card reveal delay-1">
+          <div class="plan-badge">Starter</div>
+          <div class="plan-price"><span class="currency">$</span>29<span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li>✔ Gym access (6am–10pm)</li>
+            <li>✔ Locker room & showers</li>
+            <li>✔ 2 group classes/week</li>
+            <li>✔ Basic progress tracking</li>
+            <li class="disabled">✘ Personal trainer sessions</li>
+            <li class="disabled">✘ Nutrition consultation</li>
+            <li class="disabled">✘ Premium Vault access</li>
+          </ul>
+          <a href="#signup" class="btn-outline full-width">Get Started</a>
+        </div>
+
+        <div class="plan-card featured reveal delay-2">
+          <div class="plan-badge">Most Popular</div>
+          <div class="plan-price"><span class="currency">$</span>59<span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li>✔ 24/7 Gym access</li>
+            <li>✔ Locker room & showers</li>
+            <li>✔ Unlimited group classes</li>
+            <li>✔ Full progress tracking</li>
+            <li>✔ 2 PT sessions/month</li>
+            <li>✔ Nutrition consultation</li>
+            <li class="disabled">✘ Premium Vault access</li>
+          </ul>
+          <a href="#signup" class="btn-primary full-width pulse-glow">Join Pro</a>
+        </div>
+
+        <div class="plan-card reveal delay-3">
+          <div class="plan-badge">Elite</div>
+          <div class="plan-price"><span class="currency">$</span>99<span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li>✔ 24/7 Gym access</li>
+            <li>✔ Locker room & showers</li>
+            <li>✔ Unlimited group classes</li>
+            <li>✔ Full progress tracking</li>
+            <li>✔ 4 PT sessions/month</li>
+            <li>✔ Monthly nutrition plan</li>
+            <li>✔ <strong>Premium Vault access</strong></li>
+          </ul>
+          <a href="#signup" class="btn-outline full-width">Go Elite</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP FORM -->
+  <section class="section signup-section" id="signup">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Start Today</p>
+        <h2>Create Your <span class="accent">Account</span></h2>
+      </div>
+      <div class="signup-form-wrapper reveal delay-1">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" placeholder="John Doe" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="john@example.com" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+1 (555) 000-0000" />
+        </div>
+        <div class="form-group">
+          <label>Select Plan</label>
+          <select>
+            <option>Starter – $29/mo</option>
+            <option>Pro – $59/mo</option>
+            <option>Elite – $99/mo</option>
+          </select>
+        </div>
+        <button class="btn-primary full-width pulse-glow" onclick="handleSignup()">Reserve My Spot</button>
+        <p class="form-note">No credit card required for your first week.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Questions</p>
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">POWER<span>GYM</span></a>
+        <p>Forging champions since 2012.<br/>123 Iron Street, Fitness City</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="membership.html">Membership</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="shop.html">Shop</a>
+        <a href="premium-content.html">Premium Vault</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 PowerGym. All rights reserved.</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
